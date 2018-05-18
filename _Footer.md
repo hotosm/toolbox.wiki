@@ -1,0 +1,1 @@
+![HOT logo](https://github.com/hotosm/toolbox/raw/master/resources/logos/Hot_logo_with_text_300x125.png)
