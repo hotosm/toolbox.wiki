@@ -16,7 +16,8 @@
 
 ## 3. Digitization and editing
 * Working with the Tasking Manager
-* OpenAerialMap
+* [Working with imagery](3.2-Working-With-Imagery)
+  * OpenAerialMap
 * iD and JOSM
 * Data collection servers
   * OpenMapKit Server (POSM)
