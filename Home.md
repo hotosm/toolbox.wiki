@@ -3,7 +3,7 @@
 ## 1. Running a mapping project
 * Preparations
   * Organized mapping - "OSM Directed Editing"
-* Opening OSM accounts
+* [Opening OSM accounts](1.2-Opening-OSM-accounts)
 * Communications
 * Logistics
 * Safety and Security
