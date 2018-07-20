@@ -52,5 +52,6 @@
 
 ## 7. Data use and analysis
 * QGIS
+  * Creating an Atlas in QGIS
 * Print maps
 * Dynamic maps
