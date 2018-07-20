@@ -15,7 +15,7 @@
 * Overpass
 
 ## 3. Digitization and editing
-* Working with the Tasking Manager
+* [Working with the Tasking Manager](3.1-Working-with-the-HOT-Tasking-Manager)
 * [Working with imagery](3.2-Working-With-Imagery)
   * OpenAerialMap
 * iD and JOSM
