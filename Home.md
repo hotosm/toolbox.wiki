@@ -53,7 +53,7 @@
 
 ## 7. Data use and analysis
 * QGIS
-  * [Installing QGIS](7.1.2-Installing-QGIS)
-  * [Creating an Atlas in QGIS](7.1.1-Creating-an-Atlas-in-QGIS)
+  * [Installing QGIS](7.1.1-Installing-QGIS)
+  * [Creating an Atlas in QGIS](7.1.2-Creating-an-Atlas-in-QGIS)
 * Print maps
 * Dynamic maps
