@@ -9,6 +9,7 @@
 * Safety and Security
 * [Hardware](1.7-Hardware)
 * Setting up phones and servers
+* Training and workshops
 
 ## 2. Core technology
 * OpenStreetMap
