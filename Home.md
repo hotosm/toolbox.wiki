@@ -9,7 +9,7 @@
 * Safety and Security
 * [Hardware](1.7-Hardware)
 * Setting up phones and servers
-* Training and workshops
+* [Training and workshops](https://github.com/hotosm/toolbox/wiki/1.8-Trainings-and-Workshops)
   * [Software and Tools to Share](https://github.com/hotosm/toolbox/wiki/1.8.1-Software-and-Tools-to-Share)
 
 ## 2. Core technology
