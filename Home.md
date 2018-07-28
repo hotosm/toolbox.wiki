@@ -62,7 +62,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * QGis (plugins)
 
 ## 7. Data use and analysis
-* QGIS
+* [QGIS](https://github.com/hotosm/toolbox/wiki/7.1-QGIS)
   * [Installing QGIS](7.1.1-Installing-QGIS)
   * [Creating an Atlas in QGIS](7.1.2-Creating-an-Atlas-in-QGIS)
 * Print maps
