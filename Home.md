@@ -13,7 +13,7 @@
   * [Software and Tools to Share](https://github.com/hotosm/toolbox/wiki/1.8.1-Software-and-Tools-to-Share)
 
 ## 2. Core technology
-* OpenStreetMap
+* [OpenStreetMap](https://github.com/hotosm/toolbox/wiki/2.1-OpenStreetMap)
 * Overpass
 
 ## 3. Digitization and editing
