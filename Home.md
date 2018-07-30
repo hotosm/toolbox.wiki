@@ -10,9 +10,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 # Table of Contents
 
 ## 1. Running a mapping project
-* Preparations
-  * Organized mapping - "OSM Directed Editing"
-* [Opening OSM accounts](1.2-Opening-OSM-accounts)
+* Mapping Project Workflow
 * Communications
 * Logistics
 * [Safety and Security](1.5-Safety-and-Security-for-Field-Operations)
@@ -23,6 +21,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 
 ## 2. Core technology
 * [OpenStreetMap](https://github.com/hotosm/toolbox/wiki/2.1-OpenStreetMap)
+  * [Opening OSM accounts](1.2-Opening-OSM-accounts)
 * Overpass
 
 ## 3. Digitization and editing
