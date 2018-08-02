@@ -48,7 +48,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * OpenMapKit
 
 ## 5. Data cleaning, upload and Quality Assurance
-* Management of collected data
+* [Management of collected data](5.1-Management-of-Collected-Data)
 * [Data cleaning and validation](5.2-Data-Cleaning-and-Validation)
 * JOSM
   * Preset files/forms
