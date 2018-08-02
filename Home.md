@@ -49,7 +49,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 
 ## 5. Data cleaning, upload and Quality Assurance
 * Management of collected data
-* Data cleaning and validation
+* [Data cleaning and validation](5.2-Data-Cleaning-and-Validation)
 * JOSM
   * Preset files/forms
   * Validation map styles
