@@ -12,7 +12,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 ## 1. Running a mapping project
 * [Mapping Project Workflow](https://github.com/hotosm/toolbox/wiki/1.1-Mapping-Project-Workflow)
 * Communications
-* Logistics
+* [Logistics](1.3-Logistics)
 * [Safety and Security](1.4-Safety-and-Security-for-Field-Operations)
 * [Hardware](1.5-Hardware)
   * Setting up phones and servers
