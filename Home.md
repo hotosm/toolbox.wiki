@@ -38,7 +38,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * Data model
   * What data are you collecting?
   * [Designing the data model](4.1.2-Designing-The-Data-Model)
-* Data collection applications
+* [Data collection applications](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications)
   * OpenDataKit
   * OpenMapKit
 * Creating forms
