@@ -71,3 +71,6 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * InaSAFE
 * Print maps
 * Dynamic maps
+
+## 8. Comprehensive Documents
+* Participatory Mapping Toolkit: A Guide for Refugee Contexts
