@@ -42,7 +42,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * [OpenDataKit](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#open-data-kit-odk)
   * [OpenMapKit](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#openmapkit-omk)
   * [KoboCollect](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#kobocollect)
-* [Creating forms (ODK/OMK)](https://github.com/hotosm/toolbox/wiki/4.3-Creating-forms-(ODK-OMK))
+* [Creating forms (ODK/OMK)](https://github.com/hotosm/toolbox/wiki/4.3-Creating-forms-(ODK-OMK)
   * Example forms
 * [Portable OpenStreetMap (POSM)](http://posm.io/)
 * Creating deployments
