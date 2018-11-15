@@ -55,7 +55,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   - [Serverless Data](5.1.2-Liberia-LEGIT-Data)
 * Data cleaning and validation workflows
   - [OpenMapKit Data Cleaning](5.2-Data-Cleaning-and-Validation)
-  - Drainage data cleaning
+  - Drainage Data Cleaning
 * [Data Cleaning with JOSM](https://github.com/hotosm/toolbox/wiki/5.3-Data-Cleaning-with-JOSM)
   * Preset files/forms
   * Validation map styles
