@@ -53,7 +53,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * Management of collected data
   - [Server Data](5.1.1-Botswana-NMP-Data)
   - [Serverless Data](5.1.2-Liberia-LEGIT-Data)
-* [Data cleaning and validation](5.2-Data-Cleaning-and-Validation)
+* [Data cleaning and validation workflows](5.2-Data-Cleaning-and-Validation)
 * [Data Cleaning with JOSM](https://github.com/hotosm/toolbox/wiki/5.3-Data-Cleaning-with-JOSM)
   * Preset files/forms
   * Validation map styles
