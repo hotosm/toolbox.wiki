@@ -61,6 +61,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * Validation map styles
 * [OSMCha](https://osmcha.mapbox.com/)
 * Osmose
+* Map Campaigner
 
 ## 6. Data export
 * Export Tool
@@ -74,6 +75,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * InaSAFE
 * Print maps
 * Dynamic maps
+* OSM Analytics
 
 ## 8. Comprehensive Documents
 * Participatory Mapping Toolkit: A Guide for Refugee Contexts
