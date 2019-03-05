@@ -59,9 +59,10 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * [Data Cleaning with JOSM](https://github.com/hotosm/toolbox/wiki/5.3-Data-Cleaning-with-JOSM)
   * Preset files/forms
   * Validation map styles
-* [OSMCha](https://osmcha.mapbox.com/)
-* Osmose
-* Map Campaigner
+* [Quality-Assurance-Tools](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools)
+  * [OSMCha](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools#osmcha)
+  * [Osmose](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools#osmose-)
+  * [Map Campaigner](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools#mapcampaigner)
 
 ## 6. Data export
 * Export Tool
