@@ -29,10 +29,6 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * [Working with imagery](3.2-Working-With-Imagery)
   * OpenAerialMap
 * iD and JOSM
-* Data collection servers
-  * OpenMapKit Server (POSM)
-  * Kobo
-  * ONA
 
 ## 4. Data collection and field mapping
 * Data model
@@ -45,9 +41,10 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * [Maps.me](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#mapsme)
 * [Creating forms (ODK/OMK)](https://github.com/hotosm/toolbox/wiki/4.3-Creating-forms-(ODK-OMK))
   * Example forms
-* [Portable OpenStreetMap (POSM)](http://posm.io/)
-* Creating deployments
-  * OpenMapKit
+* Data collection servers
+  * OpenMapKit Server (POSM)
+  * Kobo
+  * ONA
 
 ## 5. Data cleaning, upload and Quality Assurance
 * Management of collected data
