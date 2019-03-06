@@ -62,9 +62,10 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * [Map Campaigner](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools#mapcampaigner)
 
 ## 6. Data export
-* Export Tool
-* HDX
-* QGis (plugins)
+* [Data Export Tools Overview](https://github.com/hotosm/toolbox/wiki/6.-Data-Export-Tools)
+  * [HOT Export Tool](https://github.com/hotosm/toolbox/wiki/6.-Data-Export-Tools#hot-export-tool)
+  * [HDX](https://github.com/hotosm/toolbox/wiki/6.-Data-Export-Tools#humanitarian-data-exchange-hdx)
+  * [QGIS Plug-Ins](https://github.com/hotosm/toolbox/wiki/6.-Data-Export-Tools#quickosm)
 
 ## 7. Data use and analysis
 * [QGIS](https://github.com/hotosm/toolbox/wiki/7.1-QGIS)
