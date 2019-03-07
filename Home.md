@@ -67,7 +67,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * [Creating an Atlas in QGIS](7.1.2-Creating-an-Atlas-in-QGIS)
 * InaSAFE
 * Web & Interactive Maps
-* OSM Analytics
+* [OSM Analytics](https://github.com/hotosm/toolbox/wiki/7.4-OSM-Analytics)
 
 ## 8. Comprehensive Documents
 * Participatory Mapping Toolkit: A Guide for Refugee Contexts
