@@ -31,20 +31,14 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * iD and JOSM
 
 ## 4. Data collection and field mapping
-* Data model
-  * What data are you collecting?
-  * [Designing the data model](4.1.2-Designing-The-Data-Model)
+* [Data model](4.1.2-Designing-The-Data-Model)
 * [Data collection applications](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications)
   * [OpenDataKit](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#open-data-kit-odk)
   * [OpenMapKit](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#openmapkit-omk)
   * [KoboCollect](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#kobocollect)
   * [Maps.me](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#mapsme)
 * [Creating forms (ODK/OMK)](https://github.com/hotosm/toolbox/wiki/4.3-Creating-forms-(ODK-OMK))
-  * Example forms
 * Data collection servers
-  * OpenMapKit Server (POSM)
-  * Kobo
-  * ONA
 
 ## 5. Data cleaning, upload and Quality Assurance
 * Data Cleaning & Quality Assurance Overview
