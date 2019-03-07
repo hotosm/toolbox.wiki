@@ -22,7 +22,6 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 ## 2. Core technology
 * [OpenStreetMap](https://github.com/hotosm/toolbox/wiki/2.1-OpenStreetMap)
   * [Opening OSM accounts](1.2-Opening-OSM-accounts)
-* Overpass
 
 ## 3. Digitization and editing
 * [Working with the Tasking Manager](3.1-Working-with-the-HOT-Tasking-Manager)
@@ -67,8 +66,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * [Installing QGIS](7.1.1-Installing-QGIS)
   * [Creating an Atlas in QGIS](7.1.2-Creating-an-Atlas-in-QGIS)
 * InaSAFE
-* Print maps
-* Dynamic maps
+* Web & Interactive Maps
 * OSM Analytics
 
 ## 8. Comprehensive Documents
