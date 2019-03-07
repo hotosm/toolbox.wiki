@@ -47,16 +47,17 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * ONA
 
 ## 5. Data cleaning, upload and Quality Assurance
+* Data Cleaning & Quality Assurance Overview
 * Management of collected data
   - [Server Data](5.1.1-Botswana-NMP-Data)
   - [Serverless Data](5.1.2-Liberia-LEGIT-Data)
 * Data cleaning and validation workflows
-  - [OpenMapKit Data Cleaning](5.2-Data-Cleaning-and-Validation)
+  - [OpenMapKit Field Data Cleaning Workflow] (https://github.com/hotosm/toolbox/wiki/5.2-OMK-Field-Data-Cleaning-Workflow)
   - Drainage Data Cleaning
 * [Data Cleaning with JOSM](https://github.com/hotosm/toolbox/wiki/5.3-Data-Cleaning-with-JOSM)
   * Preset files/forms
   * Validation map styles
-* [Quality-Assurance-Tools](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools)
+* [Quality Assurance Tools](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools)
   * [OSMCha](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools#osmcha)
   * [Osmose](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools#osmose-)
   * [Map Campaigner](https://github.com/hotosm/toolbox/wiki/5.4-Quality-Assurance-Tools#mapcampaigner)
