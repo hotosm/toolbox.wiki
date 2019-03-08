@@ -36,8 +36,12 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
   * [OpenDataKit](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#open-data-kit-odk)
   * [OpenMapKit](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#openmapkit-omk)
   * [KoboCollect](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#kobocollect)
-  * [Maps.me](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#mapsme)
-* [Creating forms (ODK/OMK)](https://github.com/hotosm/toolbox/wiki/4.3-Creating-forms-(ODK-OMK))
+  * [OSMTracker](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#osmtracker)
+  * [Maps.ME](https://github.com/hotosm/toolbox/wiki/4.2-Data-collection-applications#mapsme)
+* [Navigation applications](https://github.com/hotosm/toolbox/wiki/4.3-Navigation-Applications)
+  * [OSMAnd](https://github.com/hotosm/toolbox/wiki/4.3-Navigation-Applications#osmand)
+  * [Maps.ME](https://github.com/hotosm/toolbox/wiki/4.3-Navigation-Applications#mapsme)
+* [Creating forms (ODK/OMK)](https://github.com/hotosm/toolbox/wiki/4.4-Creating-forms-(ODK-OMK))
 * Data collection servers
 
 ## 5. Data cleaning, upload and Quality Assurance
