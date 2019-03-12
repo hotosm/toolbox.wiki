@@ -75,5 +75,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 * Web & Interactive Maps
 * [OSM Analytics](https://github.com/hotosm/toolbox/wiki/7.4-OSM-Analytics)
 
-## 8. Comprehensive Documents
+## 8. Monitoring & Evaluation
+
+## 9. Comprehensive Documents
 * Participatory Mapping Toolkit: A Guide for Refugee Contexts
