@@ -78,4 +78,5 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 ## 8. Monitoring & Evaluation
 
 ## 9. Comprehensive Documents
-* Participatory Mapping Toolkit: A Guide for Refugee Contexts
+* [Participatory Mapping Toolkit: A Guide for Refugee Contexts](https://www.hotosm.org/resources/participatory-mapping-toolkit/)
+* [Planning a Mapping Project with OpenStreetMap (GFDRR OpenDRI and HOT)](http://gfdrr.github.io/community-mapping/)
