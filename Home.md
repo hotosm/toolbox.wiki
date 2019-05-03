@@ -11,7 +11,7 @@ Many pages in this wiki will contain **Training Materials** produced by HOT. The
 
 ## 1. Running a mapping project
 * [Mapping Project Workflow](https://github.com/hotosm/toolbox/wiki/1.1-Mapping-Project-Workflow)
-   * Example:
+   * Examples:
       - [LEGIT Project Workflow](https://github.com/hotosm/toolbox/wiki/1.1.1-LEGIT-Project-Workflow)
       - [OCA Monrovia Project Workflow](https://github.com/hotosm/toolbox/wiki/1.1.2-OCA-Monrovia-Project-Workflow)
 * Communications
